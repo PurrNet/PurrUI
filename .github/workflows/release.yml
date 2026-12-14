@@ -3,6 +3,9 @@ on:
   push:
     branches: [ dev, release ]
   workflow_dispatch:
+# Pushes the version commit and tag, and creates the GitHub release
+permissions:
+  contents: write
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 jobs:
